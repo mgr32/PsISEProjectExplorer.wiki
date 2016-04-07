@@ -5,6 +5,6 @@
 * Added multi-selection support to the tree view.
 * Minor bugfixes.
 
-##### 1.3.1
+##### 1.3.2
 
 * Published PsISEProjectExplorer to [PowerShell Gallery](https://www.powershellgallery.com/packages/PsISEProjectExplorer/)
