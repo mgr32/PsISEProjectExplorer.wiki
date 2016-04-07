@@ -1,4 +1,4 @@
-* [What's-new]
-* [Configuration file]
-* [How to build]
-* [Third party libraries]
+* [[What's new]]
+* [[Configuration file]]
+* [[How to build]]
+* [[Third party libraries]]
