@@ -1,4 +1,4 @@
-##### 1.4.0 (unreleased)
+##### 1.4.0
 
 Features:
 * Git / other VCS support (by adding access to shell extensions). 
