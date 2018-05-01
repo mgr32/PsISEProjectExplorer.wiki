@@ -1,3 +1,15 @@
+##### 1.4.1 / 1.5.0
+
+Features:
+#35 - Add three-state indexing option - index contents of all files, index contents of local files only, index no files
+#67 - Add toggle button to sort functions by name or by line number
+#76 - Add 'Dot Source' context menu option to dot source selected file at current cursor location
+#81 - Add regions as additional level in node hierarchy (when functions are sorted by line number)
+
+Bugfixes:
+#80 - OneDrive "Files On Demand" support
+#78 - Go to definition opens separate file if function is defined in current file and the separate file
+
 ##### 1.4.0
 
 Features:
